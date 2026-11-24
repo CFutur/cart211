@@ -37,66 +37,71 @@ nav a:hover {
 }
 
 .im1 img {
-    position: fixed;
+    position: absolute;
     width: auto;
     height: auto;
-    left: 100%;
-    margin-top: 35%;
+    left: 1%;
+    margin-top: 400px;
 }
 
 .im2 img {
-    position: fixed;
+    /* position:static; */
+    position: absolute;
+    /* position: fixed; */
+    /* position: relative; */
+    /* position:sticky; */
     width: auto;
     height: auto;
-    right: 0%;
-    margin-top: 10px;
+    right: 1%;
+    margin-top: -200px;
 }
 
 .im3 img {
     position: absolute;
-    width: 150px;
+    width: 200px;
     height: 400px;
-    left: 20px;
-    margin-top: 1%;
+    left: 1%;
+    margin-top: -30px;
 }
 
 .im4 img {
     position: absolute;
-    width: 150px;
-    height: auto;
-    right: 20px;
-    margin-top: 15%;
+    width: 200px;
+    height: 400px;
+    right: 1%;
+    margin-top: 30px;
 }
 
 .im5 img {
     position: absolute;
     width: 200px;
-    height: 200px;
-    left: 1100px;
+    height: 400px;
+    left: 1%;
     margin-top: -20px
 }
 
 .im6 img {
     position: absolute;
-    width: 100px;
-    height: 100px;
-    left: 100px;
-    margin-top: 300px;
+    width: 200px;
+    height: 400px;
+    right: 1%;
+    margin-top: -20px
 }
 
 .im7 img {
     position: absolute;
-    width: 100px;
-    height: 100px;
-    left: 100px;
+    width: 200px;
+    height: 400px;
+    left: 1%;
     margin-top: 400px;
 }
 
 .im8 img {
     position: absolute;
-    width: 100px;
-    height: 100px;
-    left: 100px;
+    width: 200px;
+    height: 400px;
+    right: 1%;
+    margin-top: 400px;
 }
 
 .im9 img {
@@ -155,12 +160,12 @@ nav a:hover {
     left: 100px;
 }
 
-.im17 img {
+/* .im17 img {
     position: absolute;
     width: 100px;
     height: 100px;
     left: 100px;
-}
+} */
 
 
 
@@ -170,6 +175,24 @@ nav a:hover {
     margin-left: 15%;
     margin-top: 10%;
 }
+
+/* this one is in the main css coding */
+/* #wrapper {
+    margin-top: 50px;
+    float: right;
+    width: 60%;
+    margin-right: 50px;
+} */
+
+/* this one belongs in the media query */
+/* .wrapper {
+    margin-top: 500px;
+    position: relative;
+    width: 90%;
+    margin: 0 auto;
+    float: none;
+    line-height: 150%;
+} */
 
 /* #wrapper { */
 /* float: none;
@@ -223,27 +246,185 @@ footer {
     font-style: italic;
 }
 
-@media (max-width: 375px) {
+/* 
+@media screen and (max-width: 800px) {
 
+    .im2 img {
+        width: 100px;
+        height: 100px;
+        right: -20%;
+        position: absolute;
 
+    }
+
+    /* 
     .wrapper {
         margin-top: 500px;
-        position: fixed;
+        position: absolute;
         width: 90%;
         margin: 0 auto;
         float: none;
         line-height: 150%;
-    }
+    } */
 
-    .main {
+/* .main {
         text-align: justify;
-    }
+    } */
 
-    .ads {
+/* .ads {
         position: absolute;
         width: 50%;
         height: 50%;
 
         gap: 16px;
+    } */
+/* } */
+@media screen and (max-width: 1400px) {
+    #wrapper {
+        float: none;
+        width: 60%;
+        margin-left: 20%;
+        margin-top: 10%;
     }
 }
+
+
+@media screen and (max-width: 1300px) {
+    .im2 img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .im5 img {
+        width: 150px;
+        height: 350px;
+    }
+
+    .im6 img {
+        width: 150px;
+        height: 350px;
+    }
+
+    .im7 img {
+        width: 150px;
+        height: 350px;
+    }
+
+    .im8 img {
+        width: 150px;
+        height: 350px;
+    }
+
+    body {
+        background: rgb(244, 7, 252)
+    }
+
+}
+
+@media screen and (max-width: 980px) {
+    .im2 img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .im5 img {
+        width: 100px;
+        height: 300px;
+    }
+
+    .im6 img {
+        width: 100px;
+        height: 300px;
+    }
+
+    .im7 img {
+        width: 100px;
+        height: 300px;
+    }
+
+    .im8 img {
+        width: 100px;
+        height: 300px;
+    }
+
+    body {
+        background: rgb(21, 235, 39)
+    }
+
+    header h1 {
+        font-size: 80px;
+        color: rgb(12, 166, 255);
+    }
+}
+
+@media screen and (max-width: 761px) {
+    .im2 img {
+        position: absolute;
+        right: -20%;
+        width: 100px;
+        height: 100px;
+    }
+
+    .im5 img {
+        position: absolute;
+        /* left: -20%; */
+        width: 100px;
+        height: 300px;
+    }
+
+    .im6 img {
+        position: absolute;
+        right: -20%;
+        width: 100px;
+        height: 300px;
+
+    }
+
+    .im7 img {
+        position: absolute;
+        /* left: -20%; */
+        width: 100px;
+        height: 300px;
+
+    }
+
+    .im8 img {
+        position: absolute;
+        right: -20%;
+        width: 100px;
+        height: 300px;
+
+    }
+
+    body {
+        background: rgb(12, 166, 255)
+    }
+
+    header h1 {
+        font-size: 50px;
+        color: rgb(221, 236, 8);
+    }
+
+    #wrapper {
+        float: none;
+        width: 60%;
+        margin-left: 30%;
+        margin-top: 10%;
+    }
+}
+
+@media screen and (max-width: 470px) {
+    header h1 {
+        font-size: 30px;
+        color: rgb(236, 8, 8);
+    }
+
+    /* #wrapper {
+        margin-top: 50px;
+        float: right;
+        width: 60%;
+        margin-right: 50px;
+    } */
+}
+
+/* my phone: 375x667 */

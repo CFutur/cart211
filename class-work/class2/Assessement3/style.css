@@ -156,6 +156,13 @@ footer {
         line-height: 150%;
     }
 
+    /* #wrapper {
+            margin-top: 50px;
+            float: right;
+            width: 60%;
+            margin-right: 50px;
+        } */
+
     .main {
         text-align: justify;
     }
