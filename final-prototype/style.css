@@ -56,9 +56,9 @@ nav a:hover {
     color: rgb(0, 0, 0);
 }
 
-/* .img {
-    z-index: -2;
-} */
+.img {
+    z-index: 5;
+}
 
 .im1 img {
     position: absolute;
@@ -199,7 +199,7 @@ nav a:hover {
 }
 
 .im18 img {
-    z-index: -5;
+    /* z-index: -5; */
     position: absolute;
     width: 70px;
     height: 700px;
@@ -237,6 +237,49 @@ nav a:hover {
     height: 700px;
     left: 10%;
     margin-top: 2%
+}
+
+.im23 img {
+    position: absolute;
+    width: 700px;
+    height: 700px;
+    left: -10%;
+    margin-top: 50%
+}
+
+.im24 img {
+    position: absolute;
+    width: 700px;
+    height: 700px;
+    left: 50%;
+    margin-top: -20%
+}
+
+.im25 img {
+    z-index: 10;
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    left: 80%;
+    margin-top: 50%
+}
+
+.im26 img {
+    z-index: 10;
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    left: 10%;
+    margin-top: 50%
+}
+
+.im27 img {
+    z-index: 10;
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    left: 50%;
+    margin-top: 30%
 }
 
 
