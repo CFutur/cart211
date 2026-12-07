@@ -56,6 +56,10 @@ nav a:hover {
     color: rgb(0, 0, 0);
 }
 
+/* .img {
+    z-index: -2;
+} */
+
 .im1 img {
     position: absolute;
     width: auto;
@@ -195,6 +199,7 @@ nav a:hover {
 }
 
 .im18 img {
+    z-index: -5;
     position: absolute;
     width: 70px;
     height: 700px;
@@ -220,14 +225,23 @@ nav a:hover {
 
 .im21 img {
     position: absolute;
-    width: 300px;
-    height: 200px;
+    width: 800px;
+    height: 800px;
     left: 55%;
     margin-top: 45%
 }
 
+.im22 img {
+    position: absolute;
+    width: 700px;
+    height: 700px;
+    left: 10%;
+    margin-top: 2%
+}
+
 
 #wrapper {
+    z-index: -1;
     float: none;
     width: 70%;
     margin-left: 15%;
@@ -267,7 +281,7 @@ header h1 {
     font-size: 100px;
     /* margin-top: 150px; */
     margin-bottom: 5px;
-    z-index: 1;
+    z-index: -1;
 }
 
 article {

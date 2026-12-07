@@ -39,3 +39,6 @@ We did some pages about Ocean Vuong and then we had to make sure it was accessib
 ### Final prototype
 
 [Final prototype](final-prototype/page1.html)
+
+NO AI WAS USED IN THE CREATION OF THIS WEBSITE.
+FROM CODING TO THE ARTWORKS IN THE ADS, THEY WERE ALL DONE BY ME. 
